@@ -1,0 +1,2 @@
+**How to run the scripts from Microsoft management studio to have the manual back up and restore the wanted database**
+> https://aws.amazon.com/premiumsupport/knowledge-center/native-backup-rds-sql-server/
